@@ -111,7 +111,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 darwin-switch      # sudo darwin-rebuild switch --flake "$DOTDIR#kinako" の短縮形
 
 # mochi（home-manager のみ）
-hm-switch          # home-manager switch --flake "$DOTDIR#mochi" の短縮形
+hm-switch          # home-manager switch --flake "$DOTDIR#mochi" と brew bundle をまとめて実行する
 
 # canele（Ubuntu）
 nix run home-manager -- switch --flake "$DOTDIR#canele"

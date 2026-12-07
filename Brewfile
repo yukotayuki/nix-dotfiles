@@ -19,6 +19,8 @@ cask "rancher"
 
 # 開発ツール
 cask "copilot-cli"
+cask "github-copilot-app"
+cask "microsoft-copilot"
 cask "visual-studio-code"
 cask "obsidian"
 cask "claude"
