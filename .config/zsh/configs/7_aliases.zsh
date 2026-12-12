@@ -30,5 +30,7 @@ darwin-switch() {
 
 # mochi（home-manager のみ）用
 hm-switch() {
-    home-manager switch --flake "${DOTDIR:-$HOME/dotfiles}#mochi"
+    local dir="${DOTDIR:-$HOME/dotfiles}"
+    home-manager switch --flake "$dir#mochi" &&
+        brew bundle --file "$dir/Brewfile"
 }
