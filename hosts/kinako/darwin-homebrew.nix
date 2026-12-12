@@ -20,6 +20,7 @@ _:
       "font-udev-gothic-nf"
       "ghostty"
       "karabiner-elements"
+      "nextcloud-talk"
       "obsidian"
       "tailscale-app"
     ];
